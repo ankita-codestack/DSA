@@ -1,0 +1,27 @@
+# LeetCode Solutions
+
+This repository contains my solutions to LeetCode problems, written primarily in **Java**.
+
+I'm using this repository to track my problem-solving journey, strengthen my Data Structures and Algorithms (DSA) fundamentals, and improve my coding skills through consistent practice.
+
+## 👩‍💻 Author
+**Ankita Sharma**
+
+## 🛠️ Language Used
+- Java
+
+## 🎯 Goals
+- Practice DSA consistently.
+- Improve problem-solving and logical thinking.
+- Understand different approaches to solving problems.
+- Learn to write clean and optimized code.
+- Track my progress over time.
+
+## 🔗 Profiles
+- **LinkedIn:** [My LinkedIn Profile](https://www.linkedin.com/in/ankita-sharma-developer/)
+- **GitHub:** [My GitHub Profile](https://github.com/ankita-codestack)
+- **LeetCode:** [My LeetCode Profile](https://leetcode.com/u/Ankita_Shrama/)
+
+---
+
+*Learning, solving, and improving one problem at a time.* 🚀
