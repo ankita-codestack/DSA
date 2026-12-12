@@ -25,3 +25,15 @@ I'm using this repository to track my problem-solving journey, strengthen my Dat
 ---
 
 *Learning, solving, and improving one problem at a time.* 🚀
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [0283-move-zeroes](https://github.com/ankita-codestack/DSA/tree/master/0283-move-zeroes) |
+## Two Pointers
+|  |
+| ------- |
+| [0283-move-zeroes](https://github.com/ankita-codestack/DSA/tree/master/0283-move-zeroes) |
+<!---LeetCode Topics End-->
